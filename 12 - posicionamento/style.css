@@ -5,6 +5,28 @@
     box-sizing: border-box;
     font-family: Arial, Helvetica, sans-serif;
 }
+body {
+    /* colocar papel de parede */
+    background-image: url('img/foto.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+    /* mesclar cor com o papel de parede */
+    background-color:rgba(0,0,0,0.6) ;
+    background-blend-mode: darken;
+}
+
+.caixa {
+    background-image: url('img/foto.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+    /* mesclar cor com o papel de parede */
+    background-color:rgba(0,0,0,0.6) ;
+    background-blend-mode: darken;
+}
 
 img {
     max-width: 100%;
@@ -46,6 +68,8 @@ a {
     font-size: 14px;
     /* negrito */
     font-weight: bold;
+    margin-top: 6px;
+    margin-bottom: 8px;
 }
 
 .descricao {
@@ -60,4 +84,11 @@ a {
     color: #fff;
     padding: 6px 16px;
     border-radius: 8px;
+
+    display: block;
+    margin-top: 6px;
+}
+
+.card img {
+    border-radius: 12px;
 }
