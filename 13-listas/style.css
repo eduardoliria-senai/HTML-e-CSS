@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.produtos {
+    background-color: #FF6200;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+img {
+    max-width: 100%;
+}
+
+.produto {
+    background-color: #fff;
+    padding: 2px;
+    /* largura */
+    width: 145px;
+    height: 260px;
+    border-radius: 12px;
+}
+
+.produto h3  {
+    font-size: 12px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.produto img {
+    border-radius: 12px;
+}
+
+.desconto {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.oferta {
+    background-color: #CC0B39;
+    color: #fff;
+    padding: 6px;
+    border-radius: 12px;
+    font-size: 12px;
+}
+
+.black {
+    font-size: 12px;
+    color: #CC0B39;
+}
