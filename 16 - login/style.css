@@ -1,0 +1,28 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #252526;
+
+    /* colocando o login no meio da pagina */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+form {
+    background-color: #16161a;
+    color: #f1f1f1;
+    padding: 48px 72px;
+    border-radius: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 12px;
+}

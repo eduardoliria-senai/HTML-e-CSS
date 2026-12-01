@@ -14,7 +14,47 @@
         <label for="sobrenome">Sobrenome</label>
         <input type="text" id="sobrenome" placeholder="Digite seu sobrenome"><br><br>
 
-        <button type="button">Enviar</button>
+        <button type="button">Enviar</button><br><br>
+
+        <!-- tipo RADIO -->
+        <label>
+            <strong>Qual seu nivel de programador?</strong>
+        </label>
+        <label>
+            <input type="radio" name="nivel">
+            Sou iniciante
+        </label>
+        <label>
+            <input type="radio" name="nivel">
+            Medio
+        </label>
+        <label>
+            <input type="radio" name="nivel">
+            Profissional
+        </label><br><br>
+
+        <!-- tipo Select para selecionar coisas -->
+         <label for="escolaridade">
+            <strong>Sua escolaridade</strong>
+         </label>
+         <select id="escolaridade">
+            <option selected disabled value="">Selecione</option>
+            <option>Educacao basica</option>
+            <option>Ensino medio</option>
+            <option>Ensino Superior</option>
+            <option>Pós graduação</option>
+         </select>
+         <br><br>
+         <!-- tipo CHECKBOX -->
+         <label>
+            <strong>Selecione as tecnologias que voce conhece</strong>
+         </label><br><br>
+         <input type="checkbox" id="tecnologia1" name="tecnologia1" value="HTML">
+         <label for="tecnologia1">HTML</label>
+         <input type="checkbox" id="tecnologia2" name="tecnologia2" value="Javascript">
+         <label for="tecnologia2">Javascript</label>
+         <input type="checkbox" id="tecnologia3" name="tecnologia3" value="CSS">
+         <label for="tecnologia3">CSS</label>
     </form>
 </body>
 </html>
