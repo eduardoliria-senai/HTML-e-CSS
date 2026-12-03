@@ -1,0 +1,83 @@
+/* formatar a pagina */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  outline: none;
+  list-style: none;
+}
+
+header nav {
+  background-color: #181818;
+  height: 80px;
+  width: 100%;
+
+  display: flex;
+  justify-content: flex-end;
+}
+
+.lista {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin-right: 28px;
+}
+
+.lista li a {
+  text-decoration: none;
+  color: #fff;
+  padding: 20px;
+}
+
+.main {
+  width: 100%;
+  background-color: #000;
+  height: calc(100vh - 80px);
+  background-image: url('imagens/programador.png');
+
+  display: flex;
+  align-items: center;
+  padding-left: 10%;
+}
+
+.main h1 {
+    color: #fff;
+    font-size: 54px;
+}
+
+.main p {
+    font-size: 24px;
+    font-style: italic;
+    color: #1e96fc;
+    margin-top: 10px;
+    margin-bottom: 35px;
+}
+
+.botao-projetos {
+    cursor: pointer;
+    background-color: #fff;
+    border: 0;
+    padding: 14px;
+    border-radius: 4px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.sobre {
+    background-color: #fff;
+    width: 100%;
+    padding-left: 10%;
+    padding-right: 10%;
+    padding-top: 80px;
+    padding-bottom: 80px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.sobre div {
+    max-width: 50%;
+    padding-right: 40px;
+}

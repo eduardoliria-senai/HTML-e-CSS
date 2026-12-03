@@ -26,3 +26,36 @@ label {
     display: block;
     margin-bottom: 12px;
 }
+
+input {
+    font-size: 20px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+    padding: 6px 12px;
+    outline: none;
+    margin-bottom: 6px;
+}
+
+button {
+    width: 100%;
+    font-size: 18px;
+    border-radius: 4px;
+    background-color: #e54;
+    color: #fff;
+    border: none;
+    padding: 6px 12px;
+    cursor: pointer; 
+    margin-top: 6px;
+}
+
+/* passar o mouse e o botao mudar de cor (hover) */
+button:hover {
+    background-color: rgb(246, 53, 32) ;
+}
+
+a {
+    display: block;
+    color: #fff;
+    margin-top: 12px;
+    text-align: center;
+}
